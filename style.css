@@ -1,0 +1,44 @@
+/* Example of Universal Selector */
+
+* {
+  font-style:oblique;
+  background-color: black;
+}
+
+/* Example of Type Selector */
+
+h1 {
+    font-size:xx-large;
+    color:mediumvioletred;
+}
+
+/* Example of Class Selector */
+
+.alert-text {
+    color: white
+}
+
+/* Example of ID Selector */
+
+#title {
+    color: black
+}
+
+/* Example of Grouping Selector */
+
+.read,
+.unread {
+  color: white;
+  background-color: black;
+}
+
+.read {
+  stroke-width: 0cqi;
+}
+
+.unread {
+  font-style: italic;
+}
+
+/* Example of Chainning Selector */
+
